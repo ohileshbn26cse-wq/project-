@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f1">
+    <meta name="description" content="Find a realistic, low-cost side hustle that fits your skills and your student schedule.">
+    <title>Sidekick — find your first side hustle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Sidekick home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 3.5 21.3 14.7 32.5 18l-11.2 3.3L18 32.5l-3.3-11.2L3.5 18l11.2-3.3L18 3.5Z" fill="currentColor"/>
+            <circle cx="27.8" cy="8.2" r="2.2" fill="#19231D"/>
+          </svg>
+        </span>
+        <span>sidekick<span class="brand-period">.</span></span>
+      </a>
+      <div class="header-note"><span class="status-dot"></span> A little extra, on your terms</div>
+      <a class="header-link" href="#matcher">Find your match <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT CHAPTER, AFTER CLASS</p>
+          <h1 id="page-title">Make your spare<br>hours <span class="highlight">count.</span></h1>
+          <p class="intro-text">A side hustle should fit around your life, not take it over. Tell us what you’re good at and how much time you’ve got — we’ll find a few practical places to start.</p>
+          <div class="intro-proof">
+            <span class="proof-icon" aria-hidden="true">✳</span>
+            <span>Small start. Real skills. Room to grow.</span>
+          </div>
+        </div>
+        <div class="intro-art" aria-label="A small plant growing from a coin" role="img">
+          <div class="art-sun"></div>
+          <div class="art-card art-card-back"><span>YOUR TIME</span><strong>is valuable.</strong><i>✳</i></div>
+          <div class="art-pot"><span class="pot-leaf leaf-one"></span><span class="pot-leaf leaf-two"></span><span class="pot-stem"></span><span class="pot-soil"></span></div>
+          <div class="art-coin"><span>$</span></div>
+          <div class="art-sparkle sparkle-one">✦</div>
+          <div class="art-sparkle sparkle-two">✳</div>
+        </div>
+      </section>
+
+      <section class="workspace" id="matcher" aria-label="Side hustle matcher">
+        <form class="matcher-panel" id="matcher-form">
+          <div class="panel-heading">
+            <div class="panel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.8 14.1 9.9 21.2 12l-7.1 2.1L12 21.2l-2.1-7.1L2.8 12l7.1-2.1L12 2.8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <p class="panel-kicker">THE QUICK MATCH</p>
+              <h2>Start with you</h2>
+            </div>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>What are you good at? <span class="field-hint">Pick a few</span></legend>
+            <div class="skill-list" id="skill-list" aria-label="Choose your skills"></div>
+          </fieldset>
+
+          <div class="field-group hours-group">
+            <div class="label-row">
+              <label for="hours">Free hours each week</label>
+              <output class="hours-value" id="hours-value" for="hours">8 <span>hrs</span></output>
+            </div>
+            <input id="hours" name="hours" type="range" min="1" max="25" value="8">
+            <div class="range-ends"><span>1 hour</span><span>25 hours</span></div>
+          </div>
+
+          <div class="field-group budget-group">
+            <label for="budget">I can put in to get started</label>
+            <div class="select-wrap">
+              <select id="budget" name="budget">
+                <option value="0">$0 — use what I have</option>
+                <option value="15" selected>Up to $15</option>
+                <option value="30">Up to $30</option>
+                <option value="50">Up to $50</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </div>
+          </div>
+
+          <button class="match-button" type="submit">
+            <span>Find my matches</span>
+            <span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="panel-footnote"><span aria-hidden="true">🔒</span> Just for this visit — nothing is saved.</p>
+        </form>
+
+        <section class="results" aria-labelledby="results-title" aria-live="polite">
+          <div class="results-heading">
+            <div>
+              <p class="results-kicker">A GOOD PLACE TO BEGIN</p>
+              <h2 id="results-title">Your kind of side hustle<span class="heading-dot">.</span></h2>
+            </div>
+            <div class="result-count" id="result-count">— <span>ideas</span></div>
+          </div>
+          <div class="active-filters" id="active-filters"></div>
+          <div class="idea-grid" id="idea-grid"></div>
+          <p class="results-note"><span aria-hidden="true">↗</span> Earnings are broad, illustrative estimates — not a promise. Rates vary by location, experience, and who you work with.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built for big plans &amp; small starts.</span>
+      <span>Be kind to your calendar. <span aria-hidden="true">♥</span></span>
+    </footer>
+  </body>
+</html>
