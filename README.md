@@ -14,11 +14,9 @@ Then open <http://localhost:4173>.
 
 ## Deploy to GitHub Pages
 
-The included `.github/workflows/pages.yml` publishes this static site on pushes to `main` or when manually started. It assumes this app folder is the **root of its own repository**; a workflow nested inside this folder will not run from the parent `explosion/projects` repository.
+The included `.github/workflows/pages.yml` publishes this static site on pushes to `main` or when manually started. It enables GitHub Pages on its first run when repository settings allow it.
 
-1. Create or choose a repository you own, then copy the contents of this folder (including `.github`) to its root.
-2. In the repository's **Settings → Pages**, set the source to **GitHub Actions**.
-3. Push the files to `main`. The Actions run will publish the site and show its URL.
+Keep the app files and `.github` at the repository root. Push to `main` to deploy; the Actions run shows the published URL. If repository settings prevent automatic enablement, set **Settings → Pages → Source** to **GitHub Actions**, then rerun the workflow.
 
 No build step, backend, or environment variables are needed.
 
